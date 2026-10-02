@@ -11,6 +11,7 @@
 - [Glossary](Glossary)
 
 **Builds**
+- [Linux](Linux)
 - [Windows Build](Windows-Build)
 - [Android Build](Android-Build)
 - [Steam Deck](Steam-Deck)
