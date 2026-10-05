@@ -40,4 +40,5 @@
 
 **Project**
 - [Roadmap](Roadmap)
+- [How We Built It](How-We-Built-It)
 - [Community and Support](Community-and-Support)
