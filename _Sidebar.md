@@ -26,11 +26,13 @@
 - [Screen Effects](Screen-Effects)
 - [Asset Store](Asset-Store)
 - [Dev Shard](Dev-Shard)
+- [Server Compatibility](Server-Compatibility)
 
 **Developing**
 - [Scripted Runs and Probes](Scripted-Runs-and-Probes)
 - [Parity and Drift](Parity-and-Drift)
 - [Editor](Editor)
+- [World Editing](World-Editing)
 - [Manage Your Shard From the Editor](Manage-Your-Shard-From-The-Editor)
 - [Author UO Data](Author-UO-Data)
 - [Building Multis](Building-Multis)
