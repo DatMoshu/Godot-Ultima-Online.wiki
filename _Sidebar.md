@@ -23,9 +23,11 @@
 - [Servers and Accounts](Servers-and-Accounts)
 - [Controller](Controller)
 - [Mobile UI](Mobile-UI)
+- [Gump Size and Screen](Gump-Size-and-Screen)
 - [Canvas Background](Canvas-Background)
 - [Screen Effects](Screen-Effects)
 - [Asset Store](Asset-Store)
+- [Content Packs](Content-Packs)
 - [Dev Shard](Dev-Shard)
 - [Server Compatibility](Server-Compatibility)
 
@@ -35,9 +37,11 @@
 - [Editor](Editor)
 - [World Editing](World-Editing)
 - [Manage Your Shard From the Editor](Manage-Your-Shard-From-The-Editor)
+- [Admin Tab](Admin-Tab)
 - [Author UO Data](Author-UO-Data)
 - [Building Multis](Building-Multis)
 - [Architecture](Architecture)
+- [Feature Layers](Feature-Layers)
 - [Working with AI Agents](Working-With-AI-Agents)
 - [Contributing](Contributing)
 
