@@ -31,6 +31,7 @@ with the project, and the client only ever reads your install.
 - Building content: [Building Multis](Building-Multis), [Author UO Data](Author-UO-Data).
 - Contributing: [Contributing](Contributing), [Working with AI Agents](Working-With-AI-Agents), [Roadmap](Roadmap), [Glossary](Glossary).
 - A different look for the world: [Screen Effects](Screen-Effects).
+- Moving water instead of still tiles: [Water](Water).
 - Planning player helpers: [Player command index and controller research](https://github.com/DatMoshu/GodotUO/blob/main/docs/player-command-and-controller-research.md).
 - Planning the second screen: [OpenMW-DS comparison, tabs, gump transfer, and pinch scaling](https://github.com/DatMoshu/GodotUO/blob/main/docs/second-screen-ui-research.md).
 - Resizing or moving windows: [Gump size and screen controls](Gump-Size-and-Screen).
