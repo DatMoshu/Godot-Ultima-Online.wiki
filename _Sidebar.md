@@ -40,6 +40,7 @@
 - [Admin Tab](Admin-Tab)
 - [Author UO Data](Author-UO-Data)
 - [Building Multis](Building-Multis)
+- [Modding](Modding)
 - [Architecture](Architecture)
 - [Feature Layers](Feature-Layers)
 - [Working with AI Agents](Working-With-AI-Agents)
