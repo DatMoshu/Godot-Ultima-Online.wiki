@@ -8,6 +8,7 @@
 - [FAQ](FAQ)
 - [Known Issues](Known-Issues)
 - [Troubleshooting](Troubleshooting)
+- [Performance](Performance)
 - [Glossary](Glossary)
 
 **Builds**
