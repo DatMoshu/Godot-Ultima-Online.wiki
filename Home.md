@@ -32,7 +32,7 @@ separately. See [Feature Coverage](Feature-Coverage) for evidence and gaps.
 | Optional presentation | HD art, regional audio, realtime/spell lighting, styled water and ambient effects require their settings and/or installed content |
 | Godot editor | Assets, World, Gumps, MapGen, Multis, Store, Admin and AI tools; editor code is excluded from exported clients |
 | Labs | Explicit `GuoLabs=true` Debug build; experiments are excluded from all exports |
-| Platforms | [Platform Support](Platform-Support): [Platform Support](Platform-Support): [Windows](Windows-Build), [Linux](Linux), [Android](Android-Build), [Steam Deck](Steam-Deck), [Web](Web-Client); evidence differs by target |
+| Platforms | [Platform Support](Platform-Support): [Platform Support](Platform-Support): [Windows](Windows-Build), [Linux](Linux), [macOS](macOS), [Android](Android-Build), [Steam Deck](Steam-Deck), [Web](Web-Client); evidence differs by target |
 
 For exact boundaries see [Feature Layers](Feature-Layers). For every
 documented tool and launcher see the [Tool Reference](Tool-Reference)

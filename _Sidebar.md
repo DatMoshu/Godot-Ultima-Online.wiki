@@ -16,6 +16,7 @@
 **Builds**
 - [Platform Support](Platform-Support)
 - [Linux](Linux)
+- [macOS](macOS)
 - [Windows Build](Windows-Build)
 - [Android Build](Android-Build)
 - [Steam Deck](Steam-Deck)
