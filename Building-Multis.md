@@ -1,6 +1,6 @@
 # Building Multis
 
-![Multi component browser in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/multi-browser.png)
+![Multi component browser in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/multi-browser.png)
 
 House multi 0x0064 with its component list. The preview is clipped at this layout; this is not a complete multi render or native staging proof. [Capture conditions and limits](Visual-Guide#multi-browser).
 

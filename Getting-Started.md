@@ -1,6 +1,6 @@
 # Getting Started
 
-![Classic login in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/login.png)
+![Classic login in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/login.png)
 
 Empty account fields in the classic pregame path. Actual captured viewport is 640 × 480; no shard login was attempted. [Capture conditions and limits](Visual-Guide#login).
 
@@ -166,7 +166,7 @@ launchers\pipeline\02_warm_cache.bat
 ```
 
 The runtime uses `UO_CACHE_DIR`, but at audit baseline `fc9e3588` the
-`WarmCache` branch in [Main.cs](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Bootstrap/Main.cs) prints
+`WarmCache` branch in [Main.cs](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Bootstrap/Main.cs) prints
 “cache warm pass not implemented yet” and exits. Do not rely on this launcher
 to prewarm data or remove first-visit hitches. Cache regeneration is distinct
 from a working eager-warm command.

@@ -51,6 +51,6 @@ Screenshots illustrate GUO; they do not distribute the source game data.
 [FAQ](FAQ) · [Roadmap](Roadmap) · [Community and Support](Community-and-Support)
 
 GUO and ClassicUO use BSD 2-Clause; Godot is MIT. See the repository
-[license](https://github.com/DatMoshu/GodotUO/blob/main/LICENSE) and [upstream notices](https://github.com/DatMoshu/GodotUO/tree/main/docs/upstream).
+[license](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/LICENSE) and [upstream notices](https://github.com/DatMoshu/Godot-Ultima-Online/tree/main/docs/upstream).
 Ultima Online is a trademark of Electronic Arts. This is an unofficial fan
 project, unaffiliated with Electronic Arts or Broadsword Online Games.

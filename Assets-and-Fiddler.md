@@ -1,6 +1,6 @@
 # Assets and Fiddler workflows
 
-![Assets workbench in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/assets-workbench.png)
+![Assets workbench in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/assets-workbench.png)
 
 Library, paged art grid and item metadata. The harness requested 1366-wide logical sizing; the actual image is 2049 × 1350 because of desktop DPI. [Capture conditions and limits](Visual-Guide#assets-workbench).
 
@@ -25,14 +25,14 @@ before closing; previewing a replacement is not a native-data deployment.
 
 | Task | Workflow and limits |
 |---|---|
-| Static art/land/gumps/textures | Browse, create a working replacement, compare source, review export; [Static Studio](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor_staticstudio.md) |
-| External pixel editing | Export PNG/sidecar, edit in Pixelorama or your editor, import and validate; [uopack](https://github.com/DatMoshu/GodotUO/blob/main/tools/uopack/README.md), [Pixelorama](https://github.com/DatMoshu/GodotUO/blob/main/tools/pixelorama/README.md) |
-| Hue editing | Review a complete native hue candidate and its stage; [native hue staging](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor/hue_native_staging.md) |
-| String tables | Choose the declared text encoding and review conversion; [cliloc CSV](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor/cliloc_csv_exchange.md), [custom sources](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor/cliloc_custom_sources.md) |
-| Multi exchange | Select the specific Fiddler format; [TXT/UOA](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor/multi_fiddler_txt.md); other supported formats have separate guides in the [editor reference](https://github.com/DatMoshu/GodotUO/tree/main/docs/editor) |
-| Layouts and gumps | [Gump Studio](https://github.com/DatMoshu/GodotUO/blob/main/docs/ui/gump_studio.md): classic layout and native forms, capture/apply limits |
-| New native slots/animations | [Author UO Data](Author-UO-Data), [uodata_write](https://github.com/DatMoshu/GodotUO/blob/main/tools/uodata_write/README.md) |
-| Extracted asset sets | [Art extraction](https://github.com/DatMoshu/GodotUO/blob/main/docs/art_extract.md), [art_extract tool](https://github.com/DatMoshu/GodotUO/blob/main/tools/art_extract/README.md); output is your local derived data |
+| Static art/land/gumps/textures | Browse, create a working replacement, compare source, review export; [Static Studio](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor_staticstudio.md) |
+| External pixel editing | Export PNG/sidecar, edit in Pixelorama or your editor, import and validate; [uopack](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/uopack/README.md), [Pixelorama](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/pixelorama/README.md) |
+| Hue editing | Review a complete native hue candidate and its stage; [native hue staging](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor/hue_native_staging.md) |
+| String tables | Choose the declared text encoding and review conversion; [cliloc CSV](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor/cliloc_csv_exchange.md), [custom sources](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor/cliloc_custom_sources.md) |
+| Multi exchange | Select the specific Fiddler format; [TXT/UOA](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor/multi_fiddler_txt.md); other supported formats have separate guides in the [editor reference](https://github.com/DatMoshu/Godot-Ultima-Online/tree/main/docs/editor) |
+| Layouts and gumps | [Gump Studio](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/ui/gump_studio.md): classic layout and native forms, capture/apply limits |
+| New native slots/animations | [Author UO Data](Author-UO-Data), [uodata_write](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/uodata_write/README.md) |
+| Extracted asset sets | [Art extraction](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/art_extract.md), [art_extract tool](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/art_extract/README.md); output is your local derived data |
 
 ## Review and stage
 
@@ -46,10 +46,10 @@ flowchart LR
   F --> G[Explicit deployment]
 ```
 
-[Diagram image](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-pipeline.png) ·
-[SVG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-pipeline.svg)
+[Diagram image](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-pipeline.png) ·
+[SVG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-pipeline.svg)
 
-![Asset workflow from read-only data through a working project, export review, stage and verification](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-pipeline.png)
+![Asset workflow from read-only data through a working project, export review, stage and verification](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-pipeline.png)
 
 1. Preserve the source and the working project. Choose the target stage explicitly.
 2. Inspect unsupported fields, ranges, hue loss and quantization before applying.
@@ -57,10 +57,10 @@ flowchart LR
 3. Confirm the native apply step, then read the stage back independently.
 4. Deploy only the reviewed stage to a scratch client/server before real use.
 
-[Fiddler parity](https://github.com/DatMoshu/GodotUO/blob/main/tools/fiddler_parity/README.md) documents independent
+[Fiddler parity](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/fiddler_parity/README.md) documents independent
 read-back oracles, pinned upstream evidence and the limits of each proof.
 Static-art or TXT proof does not certify every other asset or multi format.
-[Asset roundtrip](https://github.com/DatMoshu/GodotUO/blob/main/tools/editor_asset_roundtrip/README.md) tests whether
+[Asset roundtrip](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/editor_asset_roundtrip/README.md) tests whether
 project replacements actually reach the client.
 
 ## Recovery and distribution

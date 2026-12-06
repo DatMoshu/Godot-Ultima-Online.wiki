@@ -1,6 +1,6 @@
 # Editor
 
-![Gump Studio in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/gump-studio.png)
+![Gump Studio in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/gump-studio.png)
 
 1600 × 1000 authoring surface with an imported classic status layout and element properties. Fixture values are synthetic. [Capture conditions and limits](Visual-Guide#gump-studio).
 
@@ -35,7 +35,7 @@ selecting, placing and moving things on the map, step by step.
 **UO Gumps** is the layout authoring tab for classic gump documents and native
 Godot forms. It includes a canvas, layers, properties, undo/redo, classic
 layout import/export and live-client capture/apply. See the
-[Gump Studio guide](https://github.com/DatMoshu/GodotUO/blob/main/docs/ui/gump_studio.md) for commands, runtime integration
+[Gump Studio guide](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/ui/gump_studio.md) for commands, runtime integration
 and the limits of custom-control captures.
 
 ## Server and client profiles
@@ -51,8 +51,8 @@ Profiles share a per-user workspace across checkouts. `UO_WORKSPACE_DIR`
 overrides its location. Each server/client pair has four separate run slots
 for settings, accounts and logs. Existing editor profiles migrate with a
 `.migrated` backup; UO installs remain in place. See the
-[server manager guide](https://github.com/DatMoshu/GodotUO/blob/main/tools/server_manager/README.md) for setup and
-the [workspace decision](https://github.com/DatMoshu/GodotUO/blob/main/docs/architecture/ADR-0032-client-profiles-and-workspace.md)
+[server manager guide](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/server_manager/README.md) for setup and
+the [workspace decision](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/architecture/ADR-0032-client-profiles-and-workspace.md)
 for the layout and migration rules.
 
 ## Asset fields

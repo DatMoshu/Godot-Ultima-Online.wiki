@@ -2,7 +2,7 @@
 
 This page is direction, not a schedule or permission to change defaults.
 The audit baseline is `main` `fc9e3588` (2026-10-28). Binding technical decisions
-live in [architecture records](https://github.com/DatMoshu/GodotUO/blob/main/docs/architecture/README.md); current work and
+live in [architecture records](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/architecture/README.md); current work and
 release status live in [GitHub Issues](https://github.com/DatMoshu/GodotUO/issues)
 and the repository's actual release/workflow pages.
 
@@ -22,16 +22,16 @@ not be read as complete parity, full server support or every-device validation.
   not-run cells rather than claiming all emulators work.
 - Platform/device checks for touch, controllers, multiple displays, rotation,
   exports and browser limitations; see [Platform Support](Platform-Support).
-- Matched Release performance evidence under the [performance gate](https://github.com/DatMoshu/GodotUO/blob/main/docs/perf/performance_gate.md).
+- Matched Release performance evidence under the [performance gate](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/perf/performance_gate.md).
   Old timing reports do not establish the current build's speed.
 - Current screenshots of settings, format-specific export dialogs and server
   operations; the [Visual Guide](Visual-Guide) records what is pictured.
 
 ## Incomplete or scoped features
 
-Full Razor CE compatibility remains a goal; [embedded scripting](https://github.com/DatMoshu/GodotUO/blob/main/docs/embedded-scripting.md)
+Full Razor CE compatibility remains a goal; [embedded scripting](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/embedded-scripting.md)
 implements a bounded subset. Runtime journal translation is an optional local
-pilot, not reviewed multilingual shard content. [Localization](https://github.com/DatMoshu/GodotUO/blob/main/docs/localization.md)
+pilot, not reviewed multilingual shard content. [Localization](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/localization.md)
 keeps future language-pack work separate.
 
 Shard-required pack negotiation and consent remain roadmap work; do not infer

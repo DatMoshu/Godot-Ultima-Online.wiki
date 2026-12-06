@@ -43,8 +43,8 @@ copy serves every tool. Some you'll use most:
 | `guo-readiness-review` | Evidence required before normal main-branch exposure. |
 | `guo-portability-review` | Fresh-clone setup, dependencies and public agent experience. |
 
-Start with the [deep review section map](https://github.com/DatMoshu/GodotUO/blob/main/docs/review/sections.md) and its
-[review contract](https://github.com/DatMoshu/GodotUO/blob/main/docs/review/contract.md). These skills need only project sources and
+Start with the [deep review section map](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/review/sections.md) and its
+[review contract](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/review/contract.md). These skills need only project sources and
 the relevant documented tools. Read their `SKILL.md` directly if automatic discovery
 is unavailable. The inherited `architecture-review` checks design/ADR coverage;
 `guo-arch-review` traces actual code and behavior.

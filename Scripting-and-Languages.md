@@ -35,7 +35,7 @@ target cursor already raised by the server.
 | Syntax | Limited Razor CE command subset; not Razor Enhanced Python |
 | Unsupported examples | Recording, agents, `@` prefixes, unlisted commands and exact upstream timing |
 
-[Embedded scripting](https://github.com/DatMoshu/GodotUO/blob/main/docs/embedded-scripting.md) contains the supported command,
+[Embedded scripting](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/embedded-scripting.md) contains the supported command,
 expression and quoting tables. Unknown commands fail validation before actions.
 Runtime world-state errors stop with a line number. External assistant plugins
 are independent; Stop here does not stop an external assistant. The test plugin
@@ -43,7 +43,7 @@ ABI proof is not proof of compatibility with every real assistant.
 
 ## Interface and shard text
 
-[Localization](https://github.com/DatMoshu/GodotUO/blob/main/docs/localization.md) distinguishes .NET resource cultures,
+[Localization](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/localization.md) distinguishes .NET resource cultures,
 UO packet language codes, selected cliloc files and shard-owned text.
 The loader falls back through its existing files; it does not automatically
 translate arbitrary server content. Per-language shard packs and language
@@ -52,7 +52,7 @@ or proper names with guessed translations.
 
 ## Optional journal translation
 
-The [runtime translation pilot](https://github.com/DatMoshu/GodotUO/blob/main/docs/localization-runtime.md) sends eligible
+The [runtime translation pilot](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/localization-runtime.md) sends eligible
 public speech/emotes/yells to a separately installed **local Ollama** service.
 It is off by default. Original text appears immediately and remains visible;
 a labeled machine translation can appear below it. It does not replace UI,

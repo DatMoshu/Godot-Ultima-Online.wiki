@@ -72,4 +72,4 @@ Use `launchers/dev/touch_probe.bat` against the local dev shard. Its added check
 
 Use `launchers/game/play.bat --dual-screen 1240x1080 --dual-probe` for the desktop second-display simulator. It additionally checks transfer in both directions, remembered position, prevention of automatic re-shelving, and mixed-display gesture rejection. The simulator does not establish physical Android gesture delivery or controller focus behavior; those still need an on-device pass.
 
-See [the research and design rationale](https://github.com/DatMoshu/GodotUO/blob/main/docs/second-screen-ui-research.md).
+See [the research and design rationale](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/second-screen-ui-research.md).

@@ -1,6 +1,6 @@
 # Servers and Accounts
 
-![Editor run bar in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/editor-runbar.png)
+![Editor run bar in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/editor-runbar.png)
 
 The existing tour highlights run controls. Its green status indicator is tour state; no live-server readiness is inferred. [Capture conditions and limits](Visual-Guide#editor-runbar).
 

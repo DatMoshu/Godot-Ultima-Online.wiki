@@ -1,6 +1,6 @@
 # AI and MCP
 
-![AI chat controls in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-chat.png)
+![AI chat controls in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-chat.png)
 
 Cropped AI dock with an empty conversation. The tour normalizes local endpoint text; no prompt was sent and no provider session was tested. [Capture conditions and limits](Visual-Guide#ai-chat).
 
@@ -10,9 +10,9 @@ operation; a reference-renderer tool cannot control a running game.
 
 | Surface | Purpose | Enablement |
 |---|---|---|
-| [guoasset](https://github.com/DatMoshu/GodotUO/blob/main/tools/guoasset/README.md) | Render reference UO assets with upstream loaders | Separate MCP program with your own data path |
-| [Client MCP](https://github.com/DatMoshu/GodotUO/blob/main/tools/guo_mcp/README.md) | Inspect a running desktop debug/source client and dispatch input | `GUO_MCP_PORT` plus matching session token; absent port means no listener; release/mobile/web excluded |
-| [Editor MCP](https://github.com/DatMoshu/GodotUO/blob/main/tools/editor_mcp/README.md) | Shared editor tool host for MCP, F3 and AI chat | AI preference, explicit port/token, then per-group permissions and mutation approvals |
+| [guoasset](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/guoasset/README.md) | Render reference UO assets with upstream loaders | Separate MCP program with your own data path |
+| [Client MCP](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/guo_mcp/README.md) | Inspect a running desktop debug/source client and dispatch input | `GUO_MCP_PORT` plus matching session token; absent port means no listener; release/mobile/web excluded |
+| [Editor MCP](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/editor_mcp/README.md) | Shared editor tool host for MCP, F3 and AI chat | AI preference, explicit port/token, then per-group permissions and mutation approvals |
 
 ## Editor AI preference
 
@@ -20,10 +20,10 @@ Editor Settings > GUO > AI > Enabled is `guo/ai/enabled`. Its source default
 is **true** when no preference exists. This makes AI available; it does not
 configure a provider or give MCP server-write permissions. Turning it off
 hides AI/discovery/MCP surfaces and cancels linked work; manual authoring stays
-available. Source: [AiFeatures](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/addons/guo_editor/AI/AiFeatures.cs).
+available. Source: [AiFeatures](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/addons/guo_editor/AI/AiFeatures.cs).
 Provider setup, dependencies and supported generation paths are in
-[AI Hub](https://github.com/DatMoshu/GodotUO/blob/main/tools/ai_hub/README.md), [Comfy tooling](https://github.com/DatMoshu/GodotUO/blob/main/tools/comfy/README.md)
-and [editor AI workspace](https://github.com/DatMoshu/GodotUO/blob/main/docs/editor_ai_workspace_plan.md). A configured API or
+[AI Hub](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/ai_hub/README.md), [Comfy tooling](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/comfy/README.md)
+and [editor AI workspace](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/editor_ai_workspace_plan.md). A configured API or
 local service is a separate requirement; do not imply it is bundled.
 
 ## Request flow
@@ -37,9 +37,9 @@ flowchart LR
   E --> F[Inspect result + audit]
 ```
 
-![Editor automation checks the AI gate, authentication, permissions and mutation approval before dispatch and result inspection](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-tool-flow.png)
+![Editor automation checks the AI gate, authentication, permissions and mutation approval before dispatch and result inspection](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-tool-flow.png)
 
-[SVG fallback](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-tool-flow.svg)
+[SVG fallback](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-tool-flow.svg)
 
 The editor's read-state, navigation/resize and connect/refresh groups start on.
 Save/backup creation, restart, restore/settings, account changes, commands and
@@ -47,11 +47,11 @@ godview actions start off. Policy persists in `editor/mcp_access.json` under
 the per-user workspace. MCP cannot grant itself permissions. A malformed or
 unreadable policy denies all calls and remains available for manual repair;
 preserve it before restoring a valid copy. See the
-[full access table](https://github.com/DatMoshu/GodotUO/blob/main/tools/editor_mcp/README.md).
+[full access table](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/editor_mcp/README.md).
 
 ## Client inspection loop
 
-Follow [Client MCP setup](https://github.com/DatMoshu/GodotUO/blob/main/tools/guo_mcp/README.md#start-a-session) to
+Follow [Client MCP setup](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/guo_mcp/README.md#start-a-session) to
 generate a token in the environment and launch the matching port. Never print
 or commit the token. Attach the stdio bridge only after the client is running.
 
@@ -68,7 +68,7 @@ Use one controller per instance and separate ports for separate instances.
 
 ## Repeatable workflows
 
-[Scenario Runner](https://github.com/DatMoshu/GodotUO/blob/main/tools/scenario_run/README.md) records scenarios,
+[Scenario Runner](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/scenario_run/README.md) records scenarios,
 expectations and evidence. Mutations are not silently approved by a scripted
 run; an action can fail immediately when approval is unavailable. The
 human driver performs actions itself while the runner checks expectations.

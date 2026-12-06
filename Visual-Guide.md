@@ -10,7 +10,7 @@ The editor tour ran **without a live shard** at 1920 × 1080, editor scale 1.
 It supplies its own yellow callouts and normalizes personal paths/endpoints.
 Selected images are cropped and losslessly PNG-optimized; no UI is fabricated.
 Click an image to inspect its native size. Per-image dimensions and hashes are
-in the [public asset register](https://github.com/DatMoshu/GodotUO/blob/main/docs/images/guides/captures.json).
+in the [public asset register](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/images/guides/captures.json).
 
 ## What these pictures prove
 
@@ -57,7 +57,7 @@ checks passing. This is documentation evidence, not a gameplay acceptance gate.
 
 ### Classic login
 
-![Classic login in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/login.png)
+![Classic login in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/login.png)
 
 Empty account fields in the classic pregame path. Actual captured viewport is 640 × 480; no shard login was attempted. [Open the guide](Getting-Started).
 
@@ -65,7 +65,7 @@ Empty account fields in the classic pregame path. Actual captured viewport is 64
 
 ### UO+ options
 
-![UO+ options in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/uoplus-options.png)
+![UO+ options in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/uoplus-options.png)
 
 1280 × 720 local UI probe: touch mode, experimental zoom, water and ambient toggles. This is a probe fixture, not a player profile recommendation. [Open the guide](Gameplay-and-Settings).
 
@@ -73,7 +73,7 @@ Empty account fields in the classic pregame path. Actual captured viewport is 64
 
 ### Assets workbench
 
-![Assets workbench in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/assets-workbench.png)
+![Assets workbench in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/assets-workbench.png)
 
 Library, paged art grid and item metadata. The harness requested 1366-wide logical sizing; the actual image is 2049 × 1350 because of desktop DPI. [Open the guide](Assets-and-Fiddler).
 
@@ -81,7 +81,7 @@ Library, paged art grid and item metadata. The harness requested 1366-wide logic
 
 ### Search by asset ID
 
-![Search by asset ID in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-search.png)
+![Search by asset ID in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-search.png)
 
 F3-style search locating backpack 0x0E75. The image is cropped to the search surface; selection does not modify installed art. [Open the guide](Editor).
 
@@ -89,7 +89,7 @@ F3-style search locating backpack 0x0E75. The image is cropped to the search sur
 
 ### Gump art browser
 
-![Gump art browser in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/gump-browser.png)
+![Gump art browser in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/gump-browser.png)
 
 Gump 0x07D0 with its source class reference. Browse UI art here; use Gump Studio to author layouts. [Open the guide](Assets-and-Fiddler).
 
@@ -97,7 +97,7 @@ Gump 0x07D0 with its source class reference. Browse UI art here; use Gump Studio
 
 ### Animation browser
 
-![Animation browser in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/animation-browser.png)
+![Animation browser in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/animation-browser.png)
 
 Body, action and direction controls with frame preview. A still does not verify playback or equipment layering. [Open the guide](Assets-and-Fiddler).
 
@@ -105,7 +105,7 @@ Body, action and direction controls with frame preview. A still does not verify 
 
 ### Hue working palette
 
-![Hue working palette in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/hue-operations.png)
+![Hue working palette in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/hue-operations.png)
 
 Project hue editing, comparison preview and range operations. Native hue preparation failed independent verification in this capture run; this image is not an export success receipt. [Open the guide](Assets-and-Fiddler).
 
@@ -113,7 +113,7 @@ Project hue editing, comparison preview and range operations. Native hue prepara
 
 ### Hue import review
 
-![Hue import review in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/hue-import.png)
+![Hue import review in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/hue-import.png)
 
 Fiddler text palette compared with the current working palette before an undoable import. The installed palette stays unchanged. [Open the guide](Assets-and-Fiddler).
 
@@ -121,7 +121,7 @@ Fiddler text palette compared with the current working palette before an undoabl
 
 ### Cliloc CSV review
 
-![Cliloc CSV review in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/cliloc-import.png)
+![Cliloc CSV review in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/cliloc-import.png)
 
 Synthetic project text with changed placeholder tokens, shown before importing into a working copy. Review tokens against consuming scripts. [Open the guide](Assets-and-Fiddler).
 
@@ -129,7 +129,7 @@ Synthetic project text with changed placeholder tokens, shown before importing i
 
 ### Cliloc language selection
 
-![Cliloc language selection in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/cliloc-japanese.png)
+![Cliloc language selection in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/cliloc-japanese.png)
 
 Japanese source strings displayed in the working-document UI. This does not prove runtime translation provider support. [Open the guide](Assets-and-Fiddler).
 
@@ -137,7 +137,7 @@ Japanese source strings displayed in the working-document UI. This does not prov
 
 ### Sound browser
 
-![Sound browser in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/sound-browser.png)
+![Sound browser in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/sound-browser.png)
 
 Occupied sound IDs and PCM metadata. A screenshot cannot demonstrate audible output. [Open the guide](Assets-and-Fiddler).
 
@@ -145,7 +145,7 @@ Occupied sound IDs and PCM metadata. A screenshot cannot demonstrate audible out
 
 ### WAV import review
 
-![WAV import review in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/sound-import.png)
+![WAV import review in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/sound-import.png)
 
 Synthetic silence compared with source PCM before an undoable working-copy import. No source sound archive is distributed. [Open the guide](Assets-and-Fiddler).
 
@@ -153,7 +153,7 @@ Synthetic silence compared with source PCM before an undoable working-copy impor
 
 ### Sound batch review
 
-![Sound batch review in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/sound-export-review.png)
+![Sound batch review in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/sound-export-review.png)
 
 Selected effects, output naming and destination controls before writing. The full source-only smoke failed sound batch export; this picture proves layout only. [Open the guide](Assets-and-Fiddler).
 
@@ -161,7 +161,7 @@ Selected effects, output naming and destination controls before writing. The ful
 
 ### Multi component browser
 
-![Multi component browser in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/multi-browser.png)
+![Multi component browser in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/multi-browser.png)
 
 House multi 0x0064 with its component list. The preview is clipped at this layout; this is not a complete multi render or native staging proof. [Open the guide](Building-Multis).
 
@@ -169,7 +169,7 @@ House multi 0x0064 with its component list. The preview is clipped at this layou
 
 ### World tools and inspector
 
-![World tools and inspector in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/world-tools.png)
+![World tools and inspector in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/world-tools.png)
 
 Britain in the editor with brush library, picker and minimap. No live shard is connected. [Open the guide](World-Editing).
 
@@ -177,7 +177,7 @@ Britain in the editor with brush library, picker and minimap. No live shard is c
 
 ### Cell and altitude guides
 
-![Cell and altitude guides in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/world-guides.png)
+![Cell and altitude guides in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/world-guides.png)
 
 Editor-only cell grid and altitude numbers over the world view. These overlays are separate from normal player rendering. [Open the guide](World-Editing).
 
@@ -185,7 +185,7 @@ Editor-only cell grid and altitude numbers over the world view. These overlays a
 
 ### Minimap visibility
 
-![Minimap visibility in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/world-map.png)
+![Minimap visibility in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/world-map.png)
 
 A different map location with the minimap hidden. This is an editor view, not proof of navigation packets or player movement. [Open the guide](World-Editing).
 
@@ -193,7 +193,7 @@ A different map location with the minimap hidden. This is an editor view, not pr
 
 ### Water authoring
 
-![Water authoring in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/water-authoring.png)
+![Water authoring in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/water-authoring.png)
 
 Water controls and Britain docks. The left test preview is explicitly synthetic; the right view uses installed art. No shard is needed for the preview. [Open the guide](Water).
 
@@ -201,7 +201,7 @@ Water controls and Britain docks. The left test preview is explicitly synthetic;
 
 ### AI chat controls
 
-![AI chat controls in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-chat.png)
+![AI chat controls in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-chat.png)
 
 Cropped AI dock with an empty conversation. The tour normalizes local endpoint text; no prompt was sent and no provider session was tested. [Open the guide](AI-and-MCP).
 
@@ -209,7 +209,7 @@ Cropped AI dock with an empty conversation. The tour normalizes local endpoint t
 
 ### Agent queue controls
 
-![Agent queue controls in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-queue.png)
+![Agent queue controls in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-queue.png)
 
 Empty shared request queue with no registered addresses or leases. This is not proof of delivery to an external agent. [Open the guide](AI-and-MCP).
 
@@ -217,7 +217,7 @@ Empty shared request queue with no registered addresses or leases. This is not p
 
 ### Content Store surface
 
-![Content Store surface in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/content-store.png)
+![Content Store surface in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/content-store.png)
 
 Empty catalogue browsing surface. This tour did not fetch a catalogue, install a pack or accept a signing key. [Open the guide](Asset-Store).
 
@@ -225,7 +225,7 @@ Empty catalogue browsing surface. This tour did not fetch a catalogue, install a
 
 ### Gump Studio
 
-![Gump Studio in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/gump-studio.png)
+![Gump Studio in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/gump-studio.png)
 
 1600 × 1000 authoring surface with an imported classic status layout and element properties. Fixture values are synthetic. [Open the guide](Editor).
 
@@ -233,13 +233,13 @@ Empty catalogue browsing surface. This tour did not fetch a catalogue, install a
 
 ### Editor run bar
 
-![Editor run bar in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/editor-runbar.png)
+![Editor run bar in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/editor-runbar.png)
 
 The existing tour highlights run controls. Its green status indicator is tour state; no live-server readiness is inferred. [Open the guide](Servers-and-Accounts).
 
 ## Existing gameplay illustration
 
-![GUO showing the gardens of Castle British on a local ModernUO shard](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/castle-british.png)
+![GUO showing the gardens of Castle British on a local ModernUO shard](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/castle-british.png)
 
 This retained repository illustration is historical: its original build,
 profile and viewport were not recorded. It is not proof of current renderer
@@ -249,10 +249,10 @@ correctness.
 
 | Diagram | Explains | Alternative |
 |---|---|---|
-| [Architecture](Architecture) | Client state, Godot host, rendering and editor boundaries | [PNG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/architecture.png), [SVG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/architecture.svg) |
-| [Asset pipeline](Assets-and-Fiddler#review-and-stage) | Source, project, review, stage and read-back | [PNG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-pipeline.png), [SVG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/asset-pipeline.svg) |
-| [AI tool flow](AI-and-MCP#request-flow) | Gate, permission, approval, dispatch and result | [PNG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-tool-flow.png), [SVG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/ai-tool-flow.svg) |
-| [Install workflow](Install-and-Update) | Configure, verify, build, connect and recover | [PNG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/first-session.png), [SVG](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/first-session.svg) |
+| [Architecture](Architecture) | Client state, Godot host, rendering and editor boundaries | [PNG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/architecture.png), [SVG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/architecture.svg) |
+| [Asset pipeline](Assets-and-Fiddler#review-and-stage) | Source, project, review, stage and read-back | [PNG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-pipeline.png), [SVG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/asset-pipeline.svg) |
+| [AI tool flow](AI-and-MCP#request-flow) | Gate, permission, approval, dispatch and result | [PNG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-tool-flow.png), [SVG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/ai-tool-flow.svg) |
+| [Install workflow](Install-and-Update) | Configure, verify, build, connect and recover | [PNG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/first-session.png), [SVG](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/first-session.svg) |
 
 ## Capture gaps
 

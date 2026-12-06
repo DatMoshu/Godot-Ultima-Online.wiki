@@ -1,6 +1,6 @@
 # Asset Store
 
-![Content Store surface in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/content-store.png)
+![Content Store surface in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/content-store.png)
 
 Empty catalogue browsing surface. This tour did not fetch a catalogue, install a pack or accept a signing key. [Capture conditions and limits](Visual-Guide#content-store).
 

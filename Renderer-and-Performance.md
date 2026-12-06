@@ -15,15 +15,15 @@ results must be kept separate.
 | Batcher probe | Keeps explicit backend selection; `--depth-world` opts the probe into Depth World |
 | Failure during admitted Depth World rendering | The capture retains a complete ordered canvas source for fallback |
 
-Sources: [DepthWorldProbe](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Render/DepthWorldProbe.cs),
-[ordered capture](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Render/DepthWorld/OrderedWorldCapture.cs),
-[batcher integration](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Render/DepthWorld/UltimaBatcher2D.OrderedWorld.cs).
+Sources: [DepthWorldProbe](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Render/DepthWorldProbe.cs),
+[ordered capture](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Render/DepthWorld/OrderedWorldCapture.cs),
+[batcher integration](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Render/DepthWorld/UltimaBatcher2D.OrderedWorld.cs).
 Do not interpret the word “Probe” in the class name as the current product status.
 
 The shared world traversal, depth/order contract and picking remain critical.
 A correct-looking empty scene does not prove roofs, mobiles, doors, blends,
 atlas uploads or targeting. See [Architecture](Architecture),
-[Parity and Drift](Parity-and-Drift) and the [performance gate](https://github.com/DatMoshu/GodotUO/blob/main/docs/perf/performance_gate.md).
+[Parity and Drift](Parity-and-Drift) and the [performance gate](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/perf/performance_gate.md).
 
 ## Recover with canvas
 
@@ -50,8 +50,8 @@ upstream range unless explicitly overridden. `--zoom-max=N` supplies a custom
 maximum. This is a limit, not the startup zoom or a measured performance target.
 The profile's base `DefaultScale` initializer is 0.7; saved values and platform
 migrations matter. Profile load/save caps retained zoom above 2.5 for the next login.
-Sources: [renderer selection](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Render/DepthWorldProbe.cs),
-[profile](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Configuration/Profile.cs).
+Sources: [renderer selection](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Render/DepthWorldProbe.cs),
+[profile](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Configuration/Profile.cs).
 
 ## Presentation options
 

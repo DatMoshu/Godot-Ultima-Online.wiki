@@ -8,7 +8,7 @@ apply only to their recorded builds and conditions; they do not establish the
 current build's speed relative to ClassicUO. Start with
 [Renderer and Performance](Renderer-and-Performance) for current selection,
 canvas recovery and interpretation limits. Read the
-[performance gate](https://github.com/DatMoshu/GodotUO/blob/main/docs/perf/performance_gate.md) before comparing results.
+[performance gate](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/perf/performance_gate.md) before comparing results.
 
 ## Run the perf lab
 

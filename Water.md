@@ -1,6 +1,6 @@
 # Water
 
-![Water authoring in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/water-authoring.png)
+![Water authoring in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/water-authoring.png)
 
 Water controls and Britain docks. The left test preview is explicitly synthetic; the right view uses installed art. No shard is needed for the preview. [Capture conditions and limits](Visual-Guide#water-authoring).
 
@@ -11,10 +11,25 @@ water exactly as ClassicUO does.
 
 ## Turn it on
 
-- In game: **Options > Video > Water**, choose **Realtime (UO colours)**, then
-  Apply. The change shows on the next frame.
-- On a phone or in the modern Options: **Video > Water**.
-- In the editor's UO World tab: **Layers > Realtime water**.
+- In game, type `-water` or open **Options > GUO > Water (live)...**.
+  **World map and water** shows the active style and has a **Water settings...** button.
+- In modern Options, open **GUO > World map and water > Water settings...**.
+- In the editor's UO World tab, use **Layers > Realtime water**.
+
+The Water panel applies changes while you play and saves them on close.
+Choose **Realtime (UO colours)** for the native tile palette or **Lighting**
+for depth colour and caustics driven by the map's coastline and seabed.
+
+- **Surface** holds wave speed and height, sun glints, wind, ripples and wakes.
+  Wind is also available under **Weather and ambience**.
+- **Shore** holds surf and foam, and shore waves for Lighting.
+- **Depth and sea floor** describes what the current map supplies. Lighting has
+  depth colour and caustics. Other styled waters offer shallow shores and their
+  strength. Switching styles keeps the saved values.
+
+**Storm (preview)** temporarily previews the storm look in Lighting. **Reset
+tuning** restores the new-player Lighting tuning or 100% for other styles and
+clears the preview.
 
 ## What it does
 
@@ -29,6 +44,13 @@ the same as with Classic tiles.
 
 ClassicUO's own **Animated water effect** option still works with Classic
 tiles. A water style replaces it while the style is on.
+
+## Maps built for one kind of water
+
+A custom map with a see-through sea and a seabed is built either for a water style or for Classic
+tiles, and looks wrong with the other. Such a map says which it wants, and GUO draws that water
+while you play it. The Water list then shows one entry, marked "set by this map". Your own choice
+is kept and comes back on a stock map.
 
 ## More styles from the Store
 
@@ -50,7 +72,7 @@ high cliffs.
 
 Install one from the Store, select a deployment that contains it in the
 Store's **Configure deployment** window, restart, then pick it under
-**Options > Video > Water**. A pack style is only numbers for one of the
+the **Water** panel. A pack style is only numbers for one of the
 looks built into GUO: it carries no code. If its pack is removed, the water
 goes back to Classic tiles.
 
@@ -68,6 +90,10 @@ checks the draw list against ClassicUO's, and takes stills. The perf probe has
 on. For the pack styles, `python tools/asset_store/water_packs.py --deploy DIR`
 installs all four and prints what to set for the scenario
 `client.render.water_pack`, which is run once per style.
+
+`client.render.water_stage` plays a staged map built for a water style (`--var stage=<files_override.txt>`,
+`facet`, `x`, `y`, `z`) with `--var style=classic` and again with a style that does not exist; both
+must show one moving sea.
 
 The pack scenario also checks a low sandy beach and holds the east docks
 shore and bay cameras for motion review. Run it with `--var style=classic` for the native

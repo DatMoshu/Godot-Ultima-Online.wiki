@@ -1,9 +1,9 @@
 # Install and update
 
 Use [Getting Started](Getting-Started) for a source build. Its requirements
-are pinned by [configuration](https://github.com/DatMoshu/GodotUO/blob/main/launchers/_shared/config.bat), the
-[C# project](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/GUO.csproj) and the
-[release workflow](https://github.com/DatMoshu/GodotUO/blob/main/.github/workflows/release.yml): Godot 4.7.2 .NET,
+are pinned by [configuration](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/launchers/_shared/config.bat), the
+[C# project](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/GUO.csproj) and the
+[release workflow](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/.github/workflows/release.yml): Godot 4.7.2 .NET,
 .NET SDK 10 for the current C# language features, desktop .NET 8 runtime,
 Python 3.12+, Git and your own Classic UO data. Android/web target .NET 9;
 web uses a separate community engine build. A standard non-.NET Godot build
@@ -52,7 +52,7 @@ data separately; never put a data directory in a public issue attachment.
    explains path precedence.
 
 Profile defaults can migrate by platform/version. The
-[platform table](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Configuration/PlatformDefaults.cs)
+[platform table](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Configuration/PlatformDefaults.cs)
 preserves values that differ from the old default; a value deliberately set
 back to that old default may migrate once. Keep a backup before upgrading.
 Wide play-session zoom is clamped to 2.5 when profiles save/load, so a new
@@ -76,6 +76,6 @@ flowchart LR
   E --> F[Preserve profile / recover with canvas]
 ```
 
-![First-session workflow from matching build and local configuration to verification, connection and recovery](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/first-session.png)
+![First-session workflow from matching build and local configuration to verification, connection and recovery](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/first-session.png)
 
-[SVG fallback](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/first-session.svg)
+[SVG fallback](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/first-session.svg)

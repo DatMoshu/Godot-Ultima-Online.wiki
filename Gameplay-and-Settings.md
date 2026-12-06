@@ -1,6 +1,6 @@
 # Gameplay and settings
 
-![UO+ options in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/uoplus-options.png)
+![UO+ options in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/uoplus-options.png)
 
 1280 × 720 local UI probe: touch mode, experimental zoom, water and ambient toggles. This is a probe fixture, not a player profile recommendation. [Capture conditions and limits](Visual-Guide#uoplus-options).
 
@@ -25,7 +25,7 @@ including failures and cases that have never run.
 
 The historical playtest exercises walking, gumps, targeting, equipment,
 combat, shopping and trade. Its scope is described in
-[the port plan](https://github.com/DatMoshu/GodotUO/blob/main/docs/port_plan.md) and [probes](Scripted-Runs-and-Probes).
+[the port plan](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/port_plan.md) and [probes](Scripted-Runs-and-Probes).
 This documentation audit does not rerun those gameplay cases.
 
 ## Settings families
@@ -34,15 +34,15 @@ This documentation audit does not rerun those gameplay cases.
 |---|---|---|
 | Screen and camera | Full-size game area, zoom, saved scale, gump placement | [Gump controls](Gump-Size-and-Screen), [profile fields](Profile-Reference) |
 | Video and presentation | Classic art or optional HD; lights, water and screen effects | [Renderer](Renderer-and-Performance), [Water](Water), [Screen Effects](Screen-Effects) |
-| Sound | Music, sound effects, footsteps/combat music; optional regional audio/recorded NPC clips | [Content Packs](Content-Packs), [profile source](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Configuration/Profile.cs) |
+| Sound | Music, sound effects, footsteps/combat music; optional regional audio/recorded NPC clips | [Content Packs](Content-Packs), [profile source](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Configuration/Profile.cs) |
 | Input | Mousewheel zoom, pathfinding, controller prompts, touch macro row | [Controller](Controller), [Mobile UI](Mobile-UI) |
-| Containers | Classic/large/grid containers, item scale, grid loot and placement | [Grid containers](https://github.com/DatMoshu/GodotUO/blob/main/docs/ui/grid_container.md), [Profile Reference](Profile-Reference) |
-| Accessibility and text | Speech/journal settings, interface language and translation | [Localization](https://github.com/DatMoshu/GodotUO/blob/main/docs/localization-runtime.md), [Profile Reference](Profile-Reference) |
+| Containers | Classic/large/grid containers, item scale, grid loot and placement | [Grid containers](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/ui/grid_container.md), [Profile Reference](Profile-Reference) |
+| Accessibility and text | Speech/journal settings, interface language and translation | [Localization](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/localization-runtime.md), [Profile Reference](Profile-Reference) |
 | Scripts and extensions | Macros, embedded scripts, desktop mods and assistant plugins | [Scripts and languages](Scripting-and-Languages), [Modding](Modding) |
-| Server/client selection | Separate editor server and client profiles and four run slots per pair | [Servers and Accounts](Servers-and-Accounts), [workspace](https://github.com/DatMoshu/GodotUO/blob/main/tools/server_manager/README.md) |
+| Server/client selection | Separate editor server and client profiles and four run slots per pair | [Servers and Accounts](Servers-and-Accounts), [workspace](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/server_manager/README.md) |
 
 The classic Options window and modern options surfaces share profile state.
-Their layouts are documented in [Modern Options](https://github.com/DatMoshu/GodotUO/blob/main/docs/ui/modern/options.md).
+Their layouts are documented in [Modern Options](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/ui/modern/options.md).
 The [Profile Reference](Profile-Reference) lists scalar property initializers;
 the platform migrations can change the effective value. Prefer the UI to
 editing JSON while a client is running.
@@ -55,7 +55,7 @@ editing JSON while a client is running.
 HD needs matching verified art; regional audio needs installed content.
 Enabling a setting does not generate or download missing content.
 The original-art path uses nearest sampling. See the
-[profile source](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Configuration/Profile.cs) and
+[profile source](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Configuration/Profile.cs) and
 [Feature Layers](Feature-Layers) before treating a visual enhancement as parity.
 
 Ambient density starts at 50 percent and its cap at 128; the source comments

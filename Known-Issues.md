@@ -12,7 +12,7 @@ your current build and steps (see [Contributing](Contributing)).
 ## Current source limitation: cache warming
 
 At audit baseline `fc9e3588`, the `WarmCache` branch in
-[Main.cs](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/src/Bootstrap/Main.cs) reports its warm pass as
+[Main.cs](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/src/Bootstrap/Main.cs) reports its warm pass as
 unimplemented and exits. The launcher exists; eager prewarming is not verified
 or implemented by that branch. Do not interpret its zero exit as a warmed cache.
 

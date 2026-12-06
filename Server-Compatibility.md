@@ -57,4 +57,4 @@ server has not been set up in the lab yet.
 version, build, configure on this computer only, with a generated admin account), starts it, runs every case
 that has a scenario, stops it and rewrites this page. `--client-version` reports another client version and
 `--evidence` names the evidence run the results are filed under. Details: `tools/server_lab/README.md` and
-[the pins table](https://github.com/DatMoshu/GodotUO/blob/main/docs/server_lab.md).
+[the pins table](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/server_lab.md).

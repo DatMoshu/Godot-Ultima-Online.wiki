@@ -56,7 +56,7 @@ comes from.
 The default world route described in early ADRs changed by the audit baseline
 `fc9e3588`. [Renderer and Performance](Renderer-and-Performance) documents
 the current Depth World selection and complete canvas fallback. The older ADR
-table below is historical context; use the [full ADR index](https://github.com/DatMoshu/GodotUO/blob/main/docs/architecture/README.md)
+table below is historical context; use the [full ADR index](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/architecture/README.md)
 for later decisions.
 
 ```mermaid
@@ -70,9 +70,9 @@ flowchart LR
   D --> H[TOOLS editor packages]
 ```
 
-![GUO keeps data readers and game state shared while Godot hosts rendering, UI and editor packages](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/architecture.png)
+![GUO keeps data readers and game state shared while Godot hosts rendering, UI and editor packages](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/architecture.png)
 
-[SVG fallback](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/architecture.svg)
+[SVG fallback](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/architecture.svg)
 
 ## The runtime, top to bottom
 

@@ -1,6 +1,6 @@
 # World Editing
 
-![World tools and inspector in GUO](https://github.com/DatMoshu/GodotUO/raw/main/docs/images/guides/world-tools.png)
+![World tools and inspector in GUO](https://github.com/DatMoshu/Godot-Ultima-Online/raw/main/docs/images/guides/world-tools.png)
 
 Britain in the editor with brush library, picker and minimap. No live shard is connected. [Capture conditions and limits](Visual-Guide#world-tools).
 
@@ -291,7 +291,7 @@ To change something, pick a tool from the rail first.
 
 ## Current workspace and bounded brushes
 
-The [World editing workspace](https://github.com/DatMoshu/GodotUO/blob/main/docs/world_workspace.md) is the detailed source
+The [World editing workspace](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/docs/world_workspace.md) is the detailed source
 guide for the compact Tools/Inspector column, brush library, Precision and
 Focus modes. Use it when an older layout illustration differs from your build.
 
@@ -305,5 +305,5 @@ Escape cancels; Ctrl+Z undoes and Ctrl+Y / Ctrl+Shift+Z redoes.
 
 Roof ghosting is an editor guide, limited to 512 static roof pieces in view.
 It does not change the runtime roof renderer. Export and read-back still need
-the [world tools](https://github.com/DatMoshu/GodotUO/blob/main/tools/world/README.md); a changed viewport alone is not
+the [world tools](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/world/README.md); a changed viewport alone is not
 proof that a server or exported client loaded the project.

@@ -20,9 +20,9 @@ exporting; installed SDKs, signing and data paths are separate prerequisites.
 The desktop C# project targets `net8.0`; Android and web conditionally target
 `net9.0`. Current source uses C# language features requiring SDK 10. The pinned
 engine is Godot 4.7.2 .NET; non-.NET builds cannot run C#. Python 3.12+ runs the
-tooling. Requirements come from [the C# project](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/GUO.csproj),
-[configuration](https://github.com/DatMoshu/GodotUO/blob/main/launchers/_shared/config.bat),
-[bootstrap](https://github.com/DatMoshu/GodotUO/blob/main/launchers/pipeline/00_bootstrap.bat) and the target doctors.
+tooling. Requirements come from [the C# project](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/GUO.csproj),
+[configuration](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/launchers/_shared/config.bat),
+[bootstrap](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/launchers/pipeline/00_bootstrap.bat) and the target doctors.
 Do not substitute a community web engine for the desktop pin.
 
 An exported game needs its matching `.pck` and assemblies, plus the user's own
@@ -36,11 +36,11 @@ server and Android/Deck's device copies are distinct deployment arrangements.
 - Client MCP is desktop debug/source only; release, Android and web exclude its listener.
 - Mods are desktop opt-in; the current packet ABI does not promise Android/web support.
 - The managed assistant host is Windows-only; external assistants have their own licenses/dependencies.
-- Browser networking needs the [WebSocket bridge](https://github.com/DatMoshu/GodotUO/blob/main/tools/ws_bridge/README.md).
+- Browser networking needs the [WebSocket bridge](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/ws_bridge/README.md).
 - Controller, touch, foldable and dual-screen tests are different from CPU/GPU performance or firmware tests.
 
-Source boundaries: [project build conditions](https://github.com/DatMoshu/GodotUO/blob/main/godot/GUO/GUO.csproj),
-[Client MCP](https://github.com/DatMoshu/GodotUO/blob/main/tools/guo_mcp/README.md), [Modding](Modding),
+Source boundaries: [project build conditions](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/godot/GUO/GUO.csproj),
+[Client MCP](https://github.com/DatMoshu/Godot-Ultima-Online/blob/main/tools/guo_mcp/README.md), [Modding](Modding),
 [Feature Layers](Feature-Layers). Check [Feature Coverage](Feature-Coverage)
 and [Server Compatibility](Server-Compatibility) for gaps.
 
